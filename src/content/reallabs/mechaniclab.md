@@ -28,7 +28,7 @@ status: "planned"
 
 ## Praxisfrage
 
-ÖPNV Fahrzeugbau- und Maintenance Behind the Scenes
+Ein Modellfahrzeug soll mithilfe eines akustisch-optischen Warnsystems Hindernisse zu erkennen geben und so Unfälle und Schäden verhindern
 
 ---
 _Dieses Reallab befindet sich aktuell in Abstimmung.
