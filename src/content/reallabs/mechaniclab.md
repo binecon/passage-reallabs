@@ -5,18 +5,18 @@ partner: "Stadtwerke Halle (Saale)"
 date: "Dezember 2026"
 location: "Halle (Saale)"
 participants: 
-- 16-20 Schüler:innen
+- 18 Schüler:innen
 - Klasse 8
 - Gemeinschaftsschule Kastanienallee Halle (Saale)
 fields:
  - Elektrotechnik und Schaltungstechnik
- - Mechanik und Mechatronik
+ - Industriemechanik, Mechatronik, Elektronik
  - Steuerungs- und Automatisierungstechnik
- - Wartung, Instandhaltung und Fehlerdiagnose
+ - Optimierung, Fahrzeugtechnik und Bauteilfertigung
 comps: 
  - Schaltkreise aufbauen und verdrahten
  - Messen, prüfen und Fehler finden
- - Mechanische Baugruppen montieren
+ - Mechanische Bauteile montieren
  - Technische Lösungen entwickeln und testen
 
 titleColor: "black" 
